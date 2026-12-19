@@ -1,0 +1,83 @@
+:root {
+  font-family: Arial, sans-serif;
+  font-size: min(.078125vw, .138889vh);
+  --gold: #ffd178;
+  --jade: #70ffe6;
+  --paper: #fffae9;
+  --night: #092033;
+  --keyline: #c8a569;
+}
+* { box-sizing: border-box }
+body { margin: 0; height: 100vh; background: #18374c; color: var(--paper); font-size: 16rem; overflow: hidden }
+#flight, canvas, #panel { position: fixed; inset: 0; width: 100%; height: 100% }
+#flight { user-select: none; touch-action: none }
+#world { display: block; cursor: crosshair }
+#world:active { cursor: grabbing }
+#instruments, #panel { pointer-events: none }
+#panel:not(:empty) { pointer-events: auto; display: grid; place-items: center; background: #03141e65 }
+#panel.title { background: linear-gradient(90deg,#081929f7 0%,#072136e8 25%,#071d2b85 43%,transparent 71%); justify-items: start }
+#panel.result { background: linear-gradient(90deg,transparent 35%,#091e3138); justify-items: end }
+.title-screen { margin-left: 7.4vw; width: 530rem; text-shadow: 0 2rem 8rem #06182d }
+.crest,.eyebrow,.scale,.table-head { font-weight: bold; color: var(--gold); letter-spacing: 2rem }
+.crest { display: flex; align-items: center; gap: 16rem; font-size: 15rem; letter-spacing: 4rem }
+.seal { width: 58rem; height: 54rem; stroke: var(--gold); stroke-width: 1.4; fill: none }
+.seal .blade { fill: var(--gold) }
+h1,h2 { font-family: Georgia, 'Times New Roman', serif; margin: 0; font-weight: 500 }
+h1 { font-size: 104rem; line-height: .87; letter-spacing: -5rem; margin: 21rem 0 27rem }
+h1 em { font-size: 103rem; color: var(--gold) }
+.scale { color: var(--jade); font-size: 16rem; letter-spacing: .6rem; text-transform: uppercase }
+i { font-style: normal; color: var(--gold); font-weight: bold; margin: 0 6rem }
+.scale i { font-size: 12rem }
+p { line-height: 1.5; font-size: 18rem; color: #e4eeee; margin: 19rem 0; max-width: 442rem }
+.start { width: 391rem; margin: 23rem 0 }
+button { color: var(--paper); font: inherit; background: #071e30ea; border: 1rem solid var(--keyline); cursor: pointer }
+button:focus-visible,button:hover { outline: 2rem solid var(--jade); outline-offset: 2rem; filter: brightness(1.18) }
+button:active { transform: translateY(1rem) }
+.action {
+  display: flex; justify-content: space-between; align-items: center;
+  width: 100%; padding: 0 19rem; height: 49rem; margin-top: 11rem;
+  font-size: 18rem; letter-spacing: .4rem; font-weight: bold; border-radius: 2rem;
+}
+.action small { font-size: 12rem; letter-spacing: 1rem; opacity: .83 }
+.major { color: var(--night); border-color: #ffe19e; background: linear-gradient(105deg,#ffe6a7,#efb953) }
+.guide { font-size: 14rem; line-height: 2.25; color: #d1e5ee; margin: 10rem 0 16rem }
+kbd { padding: 3rem 6rem; border: 1rem solid #87b8c594; background: #092234ba; color: var(--paper); font: bold 12rem Arial,sans-serif }
+.sheet {
+  width: 450rem; padding: 30rem 34rem; background: linear-gradient(155deg,#0a3341f7,#071729f7);
+  border: 1.3rem solid var(--gold); outline: 1rem solid #977856; outline-offset: 5rem;
+  box-shadow: 0 16rem 51rem #020d1896;
+}
+.eyebrow { font-size: 13rem; color: var(--jade); letter-spacing: 3rem }
+h2 { font-size: 39rem; margin: 8rem 0 20rem; color: var(--paper); letter-spacing: -.8rem }
+article { margin: 18rem 0; border-top: 1rem solid #92a6a947; padding-top: 15rem }
+article b { color: var(--gold); font-size: 20rem }
+.sheet p { font-size: 16rem; margin: 9rem 0 13rem }
+.results { margin: 0 4vw 44rem 0; width: 425rem; padding: 22rem 28rem }
+.results h2 { font-size: 40rem; margin-bottom: 10rem }
+.row,.total { display: grid; grid-template-columns: 1fr 105rem 74rem; align-items: center; min-height: 36rem }
+.row { border-bottom: 1rem solid #92a6a94a }
+.row span:not(:first-child),.total span,.total strong { text-align: right; font-variant-numeric: tabular-nums }
+.row:not(.table-head) span:nth-child(2) { font-family: monospace; font-size: 16rem; font-weight: bold }
+.row i { font-size: 12rem; margin-left: 0 }
+.table-head { font-size: 11rem; letter-spacing: 1.2rem; min-height: 25rem }
+.total { margin: 5rem 0 9rem; color: var(--gold); font-size: 19rem }
+.total strong { width: 138rem; justify-self: end; font-size: 26rem; font-family: monospace }
+.total span { font-size: 13rem }
+.stats { display:flex; justify-content:space-between; background:#020d1f80; padding: 12rem; font-size: 11rem; color: var(--jade) }
+.stats b { font-size: 16rem; color: var(--paper); padding-left: 3rem }
+.result-buttons { display: grid; grid-template-columns: 2.2fr 1fr; gap: 10rem; margin-top: 6rem }
+.result-buttons .action { height: 43rem; padding: 0 16rem; font-size: 16rem }
+.best,.sheet .best { color: var(--jade); font-size: 15rem; letter-spacing: 1rem; font-weight: bold; margin: 6rem 0 }
+#tools { position: fixed; top: 36rem; right: 24rem; display: flex; gap: 8rem }
+#tools button { padding: 8rem; width: 40rem; height: 40rem; border-radius: 50% }
+#tools svg { fill: none; stroke: var(--paper); stroke-width: 2; width: 100%; height: 100% }
+.off,.muted .on { display: none }
+.muted .off { display: block }
+.reader { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) }
+.log-link { float: right; font-size: 13rem; padding: 3rem 9rem; color: var(--gold) }
+.ledger { width: 684rem }
+.entries { max-height: 368rem; overflow-y: auto; scrollbar-color: var(--gold) var(--night) }
+.receipt { display: grid; grid-template-columns: 105rem 60rem 1fr 66rem 78rem; min-height: 33rem; align-items: center; border-bottom: 1rem solid #94b5b333; font-size: 14rem }
+.receipt time { font: 15rem monospace }
+.receipt b { color: var(--jade) }
+.receipt.table-head { font-size: 11rem }

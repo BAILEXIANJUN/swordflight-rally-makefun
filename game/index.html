@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Swordflight Rally — 3 Courses · 18 Checkpoints · 6 Wind Forks</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="./flight.css">
+</head>
+<body>
+  <main id="flight">
+    <canvas id="world" aria-label="Third-person sword flight"></canvas>
+    <canvas id="instruments" aria-hidden="true"></canvas>
+    <div id="panel"></div>
+    <div id="tools">
+      <button id="sound" aria-label="Toggle sound" title="Sound (M)" data-do="mute">
+        <svg viewBox="0 0 24 24"><path d="M3 9H7L12 5V19L7 15H3Z"/><path class="on" d="M15 8Q19 12 15 16M18 5Q25 12 18 19"/><path class="off" d="M16 9L22 15M16 15L22 9"/></svg>
+      </button>
+      <button id="pause" aria-label="Pause flight" title="Pause (Esc)" data-do="pause" hidden>
+        <svg viewBox="0 0 24 24"><path stroke-width="4" d="M8 5V19M16 5V19"/></svg>
+      </button>
+    </div>
+    <output class="reader" id="telemetry" aria-label="Current flight data"></output>
+    <noscript>Enable JavaScript to fly.</noscript>
+  </main>
+  <script type="module" src="./src/game.js"></script>
+</body>
+</html>
