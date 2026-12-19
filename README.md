@@ -1,3 +1,6 @@
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/BAILEXIANJUN/swordflight-rally-makefun/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/BAILEXIANJUN/swordflight-rally-makefun/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 # Swordflight Rally — 3 Courses · 18 Checkpoints · 6 Wind Forks
 
 Race a flying sword above three mountain realms, choosing between a jade ring that refills Qi and a gold sprint that can blow you past the next checkpoint.
